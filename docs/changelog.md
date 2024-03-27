@@ -1,3 +1,4 @@
 # Changelog
 
 - 2024-02-02: chore: scaffold iot sensor analytics repository
+- 2024-03-27: feat(kafka): add docker compose skeleton with kafka
