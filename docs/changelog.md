@@ -4,3 +4,4 @@
 - 2024-03-27: feat(kafka): add docker compose skeleton with kafka
 - 2024-03-29: feat(producer): emit synthetic factory sensor readings
 - 2024-04-16: feat(producer): inject late events and overheating episodes
+- 2024-05-10: feat(flink): add event-time window processor skeleton
