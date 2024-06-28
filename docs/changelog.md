@@ -7,3 +7,4 @@
 - 2024-05-10: feat(flink): add event-time window processor skeleton
 - 2024-05-31: feat(flink): implement watermarks and tumbling aggregates
 - 2024-06-07: feat(flink): add ewma state and anomaly detection rules
+- 2024-06-28: feat(flink): sink window metrics and alerts to influxdb
