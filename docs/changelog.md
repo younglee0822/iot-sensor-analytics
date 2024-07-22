@@ -9,3 +9,4 @@
 - 2024-06-07: feat(flink): add ewma state and anomaly detection rules
 - 2024-06-28: feat(flink): sink window metrics and alerts to influxdb
 - 2024-07-19: feat(sql): add flink sql pipeline equivalent
+- 2024-07-22: feat(influx): wire influxdb service into compose stack
