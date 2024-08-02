@@ -10,3 +10,4 @@
 - 2024-06-28: feat(flink): sink window metrics and alerts to influxdb
 - 2024-07-19: feat(sql): add flink sql pipeline equivalent
 - 2024-07-22: feat(influx): wire influxdb service into compose stack
+- 2024-08-02: feat(grafana): provision datasource and iot dashboard

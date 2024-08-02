@@ -1,0 +1,15 @@
+apiVersion: 1
+datasources:
+  - name: InfluxDB Sensors
+    uid: influx-sensors
+    type: influxdb
+    access: proxy
+    url: http://influxdb:8086
+    isDefault: true
+    jsonData:
+      version: Flux
+      organization: factory
+      defaultBucket: sensors
+      tlsSkipVerify: true
+    secureJsonData:
+      token: iot-token-please-change
