@@ -11,3 +11,4 @@
 - 2024-07-19: feat(sql): add flink sql pipeline equivalent
 - 2024-07-22: feat(influx): wire influxdb service into compose stack
 - 2024-08-02: feat(grafana): provision datasource and iot dashboard
+- 2024-09-06: feat(alerts): add kafka alert listener utility
