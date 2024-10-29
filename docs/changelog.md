@@ -14,3 +14,4 @@
 - 2024-09-06: feat(alerts): add kafka alert listener utility
 - 2024-09-13: feat(infra): terraform kinesis sns and cloudwatch alarm
 - 2024-10-02: chore: add start and stop scripts
+- 2024-10-29: docs: write architecture readme and data flow
