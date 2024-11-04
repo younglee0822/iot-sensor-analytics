@@ -15,3 +15,4 @@
 - 2024-09-13: feat(infra): terraform kinesis sns and cloudwatch alarm
 - 2024-10-02: chore: add start and stop scripts
 - 2024-10-29: docs: write architecture readme and data flow
+- 2024-11-04: refactor(processor): add alert cooldown to cut noise
