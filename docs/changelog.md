@@ -16,3 +16,4 @@
 - 2024-10-02: chore: add start and stop scripts
 - 2024-10-29: docs: write architecture readme and data flow
 - 2024-11-04: refactor(processor): add alert cooldown to cut noise
+- 2024-11-13: chore: expose flink ui and external kafka listener
