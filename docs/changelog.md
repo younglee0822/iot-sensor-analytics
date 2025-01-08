@@ -17,3 +17,4 @@
 - 2024-10-29: docs: write architecture readme and data flow
 - 2024-11-04: refactor(processor): add alert cooldown to cut noise
 - 2024-11-13: chore: expose flink ui and external kafka listener
+- 2025-01-08: docs: document assumptions and aws mapping
