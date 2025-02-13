@@ -21,3 +21,4 @@
 - 2025-01-17: feat(grafana): add vibration and alert count panels
 - 2025-01-27: chore: tune producer throughput defaults
 - 2025-02-03: chore: record kafka topic bootstrap milestone
+- 2025-02-13: docs: clarify watermark lag choice
