@@ -22,3 +22,4 @@
 - 2025-01-27: chore: tune producer throughput defaults
 - 2025-02-03: chore: record kafka topic bootstrap milestone
 - 2025-02-13: docs: clarify watermark lag choice
+- 2025-02-27: chore: note window size defaults
