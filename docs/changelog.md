@@ -24,3 +24,4 @@
 - 2025-02-13: docs: clarify watermark lag choice
 - 2025-02-27: chore: note window size defaults
 - 2025-03-06: docs: explain anomaly reason codes
+- 2025-03-14: chore: record influx bucket bootstrap
