@@ -25,3 +25,4 @@
 - 2025-02-27: chore: note window size defaults
 - 2025-03-06: docs: explain anomaly reason codes
 - 2025-03-14: chore: record influx bucket bootstrap
+- 2025-05-16: docs: polish architecture diagram
