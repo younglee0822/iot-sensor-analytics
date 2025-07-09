@@ -29,3 +29,4 @@
 - 2025-06-03: chore: stabilize compose service names
 - 2025-06-06: docs: add grafana login reminder
 - 2025-06-09: chore: capture flink sql parity notes
+- 2025-07-09: docs: mention late event injection rate
