@@ -32,3 +32,4 @@
 - 2025-07-09: docs: mention late event injection rate
 - 2025-07-14: chore: keep scripts executable
 - 2025-07-16: docs: tighten trade-off wording
+- 2025-08-06: chore: record alert listener usage
