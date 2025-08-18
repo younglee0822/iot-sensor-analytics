@@ -33,3 +33,4 @@
 - 2025-07-14: chore: keep scripts executable
 - 2025-07-16: docs: tighten trade-off wording
 - 2025-08-06: chore: record alert listener usage
+- 2025-08-18: docs: map local stack to aws services
