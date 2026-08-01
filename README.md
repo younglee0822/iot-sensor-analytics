@@ -85,3 +85,7 @@ alerts/             alert consumer
 grafana/            provisioned IoT dashboard
 infra/terraform/    AWS Kinesis/SNS/CloudWatch sketch
 ```
+## Screenshot
+<img width="1912" height="947" alt="Screenshot 2026-08-01 at 9 25 01 PM" src="https://github.com/user-attachments/assets/d90e592e-811a-40cc-b4e9-3458b39473f1" />
+<img width="1911" height="952" alt="Screenshot 2026-08-01 at 9 23 09 PM" src="https://github.com/user-attachments/assets/4aa0a71e-499b-442e-bc7a-578bc314f6ad" />
+<img width="1604" height="639" alt="Screenshot 2026-08-01 at 9 22 19 PM" src="https://github.com/user-attachments/assets/7fb8999a-4525-4207-b58b-750971a5e0c5" />
